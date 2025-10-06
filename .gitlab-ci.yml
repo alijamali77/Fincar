@@ -1,0 +1,32 @@
+default:
+  image: registry.gitlab.com/zamanltd/frontend/fincar
+
+stages:
+  - deploy
+
+deployment_dev:
+  stage: deploy
+  before_script:
+    - eval $(ssh-agent -s)
+    - echo "$DEV_SSH_KEY" | tr -d '\r' | ssh-add - > /dev/null
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - echo -e "Host *\n\tStrictHostKeyChecking no\n\n" > ~/.ssh/config
+  script:
+    - ~/.composer/vendor/bin/envoy run deploy_dev --branch=develop
+  only:
+    - develop
+
+deployment_production:
+  stage: deploy
+  before_script:
+    - eval $(ssh-agent -s)
+    - echo "$PROD_SSH_KEY" | tr -d '\r' | ssh-add - > /dev/null
+    - mkdir -p ~/.ssh
+    - chmod 700 ~/.ssh
+    - echo -e "Host *\n\tStrictHostKeyChecking no\n\n" > ~/.ssh/config
+  script:
+    - ~/.composer/vendor/bin/envoy run deploy_prod --branch=main
+  only:
+    - main
+  when: manual

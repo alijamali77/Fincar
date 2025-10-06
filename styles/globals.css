@@ -1,0 +1,347 @@
+#_rht_toaster{
+  z-index: 9999999999999999999999999999999999999999999999!important;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+* {
+  font-family: "Roboto";
+  box-sizing: border-box;
+}
+
+.container {
+  @apply px-20px;
+}
+
+.slick-track {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin: 40px auto;
+  box-sizing: border-box !important;
+}
+
+.slick-slide {
+  box-sizing: border-box !important;
+}
+
+.first-active-slide {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+}
+
+.second-active-slide {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+}
+
+.third-active-slide {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  margin-right: 1px !important;
+  box-sizing: border-box !important;
+}
+
+.slick-slide p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.second-active-slide p {
+  display: block;
+}
+
+.next-second-active-slide p {
+  transition: 1s;
+  animation-name: slideFromTop;
+  animation-duration: 1s;
+}
+
+.prev-second-active-slide p {
+  transition: 1s;
+  animation-name: slideFromBottom;
+  animation-duration: 1s;
+}
+
+.next-second-active-slide img {
+  transition: 1s;
+  animation-name: slideFromTop;
+  animation-duration: 1s;
+  display: block;
+}
+.prev-second-active-slide img {
+  transition: 1s;
+  animation-name: slideFromBottom;
+  animation-duration: 1s;
+  display: block;
+}
+
+
+.first-active-slide {
+  padding-right: 30px;
+  box-sizing: border-box !important;
+}
+.third-active-slide {
+  padding-left: 30px;
+  box-sizing: border-box !important;
+}
+
+/* Swiper styles */
+
+.swiper-pagination-bullet {
+  width: 14px !important;
+  height: 14px !important;
+  background-color: rgb(136, 143, 161) !important;
+  border: solid 1px rgb(15 23 42);
+}
+.swiper-pagination-bullet-active {
+  width: 20px !important;
+  height: 20px !important;
+  background-color: #265ea7 !important;
+  border: none;
+}
+.swiper-pagination {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  gap: 5px;
+  bottom: 0 !important;
+}
+
+.swiper {
+  width: 90vw;
+  height: 550px;
+  margin: 0 auto;
+}
+.swiper-wrapper {
+  align-items: center;
+  margin: 0;
+}
+
+
+.swiper-slide {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  transition: width 2s ease-in-out;
+}
+.swiper-slide-prev {
+  justify-content: start !important;
+}
+
+.swiper-slide p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+
+.swiper-slide-next p {
+  display: block;
+}
+
+.swiper-slide-next {
+  opacity: 1;
+  justify-content: center;
+
+}
+
+.swiper-slide-active {
+  opacity: 1;
+  justify-content: start !important;
+}
+.swiper-slide-visible {
+  justify-content: end;
+  opacity: 1;
+}
+.swiper-wrapper {
+  -webkit-transition-timing-function: linear !important;
+  -o-transition-timing-function: linear !important;
+  transition-timing-function: linear !important;
+}
+
+
+@media (max-width: 1024px) {
+  .slick-slide {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+  }
+  .slick-track {
+
+    margin: 30px auto;
+    box-sizing: border-box !important;
+  }
+  .slick-slide p {
+    display: block;
+  }
+}
+@media (max-width: 455px) {
+  .slick-track {
+
+    margin: 30px auto;
+    box-sizing: border-box !important;
+  }
+  .slick-slide {
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    box-sizing: border-box !important;
+  }
+}
+
+.mobile-active-slide {
+  padding: 0 20px !important;
+  box-sizing: border-box !important;
+}
+.mobile-active-slide p {
+  display: block;
+}
+
+.variants-img {
+  width: 100% !important;
+  max-width: 618px;
+  margin:auto;
+  min-width: 0;
+  height: 460px;
+}
+
+
+@media(max-width: 500px){
+  .variants-img {
+    height: 400px !important;
+  }
+  .variants-img .swiper-pagination{
+    gap:0;
+  }
+
+}
+@media(max-width: 430px){
+  .variants-img {
+    height: 300px !important;
+
+  }
+
+  .variants-img .swiper-pagination-bullet {
+    width: 8px !important;
+    height: 8px !important;
+    background-color: rgb(136, 143, 161) !important;
+    border: solid 1px rgb(15 23 42);
+  }
+  .variants-img .swiper-pagination-bullet-active {
+    width: 14px !important;
+    height: 14px !important;
+    background-color: #265ea7 !important;
+    border: none;
+  }
+}
+
+@keyframes fadein {
+  from {
+    opacity: 0.8;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes slideFromBottom {
+  from {
+
+    transform: translateY(30px);
+  }
+  to {
+
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideFromTop {
+  from {
+
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeInOut {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+/* Style for Modal */
+
+.ReactModal__Overlay {
+  background-color: #0000004d !important;
+  padding: 0 !important;
+  z-index: 999;
+}
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 0, 0, 0;
+    --background-end-rgb: 0, 0, 0;
+  }
+}
+
+.tooltip {
+  z-index: 50;
+  background-color: #ECF0FF;
+  width: 320px !important;
+
+
+}
+
+
+
+body {
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+}
+html {
+  height: auto !important;
+}
+
+
+/* width */
+::-webkit-scrollbar {
+  @apply w-2
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  @apply bg-brandBlue-100;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  @apply bg-brandBlue;
+}

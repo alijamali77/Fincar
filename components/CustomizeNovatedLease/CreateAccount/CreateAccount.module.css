@@ -1,0 +1,16 @@
+.backgroundImage {
+  background-color: #265ea7;
+  background-image: url("/img/Background/CreateAccountDesktop.png");
+  background-position: 50% 50%;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+@media (max-width: 700px) {
+  .backgroundImage {
+    background-color: #265ea7;
+    background-image: url("/img/Background/CreateAccountMobile.png");
+    background-position: 50% 50%;
+    background-size: cover;
+    background-repeat: no-repeat;
+  }
+}

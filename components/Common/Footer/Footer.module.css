@@ -1,0 +1,9 @@
+.footer_link_responsive {
+    @apply lg:flex-row xl:flex-row 2xl:flex-row 
+          lg:justify-between xl:justify-between 2xl:justify-between;
+  }
+  .footer_logo_responsive {
+    @apply lg:flex-row xl:flex-row 2xl:flex-row 
+          lg:justify-between xl:justify-between 2xl:justify-between
+          smm:mb-30px sm:mb-30px md:mb-30px;
+  }

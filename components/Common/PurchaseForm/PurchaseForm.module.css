@@ -1,0 +1,18 @@
+.responsiveBackground{
+    background-image: url("/img/Background/background1.png") ;
+    background-size: cover;
+}
+@media(max-width:1024px){
+    .responsiveBackground{
+        background-image: url("/img/Background/background1.png") ;
+        background-size: cover ;
+    }
+}
+
+.TrustedImages{
+
+}
+
+.divTrustedImages{
+    @apply flex justify-center items-center w-[90px] h-fit
+}

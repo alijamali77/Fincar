@@ -1,0 +1,50 @@
+.team {
+  @apply flex justify-center items-center flex-col;
+}
+.teams {
+  @apply grid grid-cols-4 gap-x-11px gap-y-38px font-roboto text-22px w-fit 
+    smm:gap-x-10px smd:gap-x-10px sm:gap-x-38px md:gap-x-38px lg:gap-x-40px xl:gap-x-38px 2xl:gap-x-38px
+       mt-38px lg:mt-30px xl:mt-30px 2xl:mt-30px;
+}
+/* .responsiveImage {
+  @apply smm:w-[50px] smm:h-[50px] smd:w-[70px] smd:h-[70px] sm:w-[100px] sm:h-[100px] md:w-[100px] md:h-[100px]
+     lg:w-[180px] lg:h-[180px] xl:w-[180px] xl:h-[180px] 2xl:w-[180px] 2xl:h-[180px];
+} */
+
+.responsive_whoIsFinCar {
+  @apply lg:text-22px xl:text-22px  2xl:text-22px 
+            lg:font-semibold xl:font-semibold 2xl:font-semibold;
+}
+
+@media (min-width: 320px) {
+  .responsiveImage {
+    height: 50px;
+    width: 50px;
+  }
+}
+
+@media (min-width: 348px) {
+  .responsiveImage {
+    height: 70px;
+    width: 70px;
+  }
+}
+
+@media (min-width: 540px) {
+  .responsiveImage {
+    height: 100px;
+    width: 100px;
+  }
+}
+
+@media (min-width: 960px) {
+  .responsiveImage {
+    height: 180px;
+    width: 180px;
+  }
+}
+
+
+
+
+
